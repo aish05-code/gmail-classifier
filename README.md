@@ -20,7 +20,7 @@ A Next.js application that integrates with Gmail API to fetch emails and classif
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/aish05-code/MagicSlidesApp_Assignment.git
+   git clone https://github.com/aish05-code/gmail-classifier.git
    cd gmail-classifier
    ```
 
